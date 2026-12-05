@@ -115,8 +115,7 @@ July 2025 – June 2026
 
 🌐 Portfolio: https://mdashif123.github.io/Portfolio/
 
-🔗 LinkedIn: Add your LinkedIn profile URL here
-
+🔗 LinkedIn: https://www.linkedin.com/in/md-ashif-a026b22a8/
 ---
 
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
